@@ -18,7 +18,6 @@
   <a href="https://github.com/nomancry-inprod/thorn">Thorn</a> &middot;
   <a href="https://github.com/nomancry-inprod/scar">Scar</a> &middot;
   <a href="https://github.com/nomancry-inprod/vein">Vein</a> &middot;
-  <a href="https://github.com/nomancry-inprod/pit">Pit</a> &middot;
   <a href="https://github.com/nomancry-inprod/registry">Registry</a>
 </p>
 
@@ -46,8 +45,6 @@
 | **[`nomancry-inprod/thorn`](https://github.com/nomancry-inprod/thorn)** | AI Agent &amp; MCP Capability Firewall | MCP JSON-RPC gateway, `untrusted[str]` taint gates, `secret[str]` canary, `linear AuditReceipt`, Honey Tarpit |
 | **[`nomancry-inprod/scar`](https://github.com/nomancry-inprod/scar)** | Time-Travel Replay &amp; What-If Debugger Ledger | `linear AssetPacket`, `ML-DSA-65` + BLAKE2b chain, SMT-LIB2 proof obligations, What-If replay SVG Diff |
 | **[`nomancry-inprod/vein`](https://github.com/nomancry-inprod/vein)** | Zero-Trust Capability-Market Agent Swarm | Least-privilege `AgentNode` isolation, `linear TaskToken`, quorum closures, `uncertain[str]` escalation |
-| **[`nomancry-inprod/pit`](https://github.com/nomancry-inprod/pit)** | Living Ecosystem &amp; Micro-Economy Arena | `linear EnergyPacket` compile-time conservation, `trait CreatureBrain`, pure capturing closures, `rc_live() == 0` |
-| **[`nomancry-inprod/showcase`](https://github.com/nomancry-inprod/showcase)** | Production reference applications | Zero-Trust AI Agent Sandbox (`uncertain[T]`, `Human.Approve`) &amp; Honey Encryption Deception Vault |
 
 ### Distribution & Tooling
 
