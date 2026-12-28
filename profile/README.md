@@ -31,8 +31,8 @@
 | Repository | Role | Key Guarantees |
 | :--- | :--- | :--- |
 | **[`nomancry-inprod/nomancry`](https://github.com/nomancry-inprod/nomancry)** | Core AI-native (90/10) systems language (`v3.6.0`) | Zero-dep Rust, ISO C99 + Cranelift JIT (`--jit`), Closures + Trait Bounds, `uses [...]`, PQC, formal proof contracts, incremental C99 cache, WASM/WASI, 12-tool MCP |
-| **[`nomancry-inprod/strata`](https://github.com/nomancry-inprod/strata)** | Multi-model database engine (`v0.7.0`) | Pure `.nc` (`linear TxLease` ACID), KV/TTL + JSON Tables + SQL/pgwire v3 + Vector Top-K + MVCC Time-Travel + BLAKE2b Merkle WAL + AEAD at-rest |
-| **[`nomancry-inprod/conduit`](https://github.com/nomancry-inprod/conduit)** | Durable message broker, job queue &amp; cron (`v0.3.0`) | Pure `.nc` (`linear DeliveryLease`), Work Queues + DLQ, Pub/Sub Streams, Cron, AEAD at-rest, WAL replication, Raft-lite fencing &amp; Prometheus `/metrics` |
+| **[`nomancry-inprod/strata`](https://github.com/nomancry-inprod/strata)** | Multi-model database engine (`v0.8.0`) | Pure `.nc` (`linear TxLease` ACID), KV/TTL + JSON Tables + SQL/pgwire v3 + Vector Top-K + MVCC Time-Travel + BLAKE2b Merkle WAL + AEAD at-rest |
+| **[`nomancry-inprod/conduit`](https://github.com/nomancry-inprod/conduit)** | Durable message broker, job queue &amp; cron (`v0.4.0`) | Pure `.nc` (`linear DeliveryLease`), Work Queues + DLQ, Pub/Sub Streams, Cron, AEAD at-rest, WAL replication, Raft-lite fencing &amp; Prometheus `/metrics` |
 | **[`nomancry-inprod/nc-shoal`](https://github.com/nomancry-inprod/nc-shoal)** | Deterministic, verifiable ML engine (`v0.3.0`) | Pure `uses []` kernels, `pre`/`post` SGD contracts, BLAKE2b-256 checkpoints, C99 `-O3` |
 | **[`nomancry-inprod/nc-sonar`](https://github.com/nomancry-inprod/nc-sonar)** | Private evolving acoustic dialect (`v0.3.0`) | `X-Wing` + `ML-DSA-65` envelopes, Honey Encryption decoys, forward-secrecy ratchet, 10% Rosetta Stone |
 | **[`nomancry-inprod/nc-seabox`](https://github.com/nomancry-inprod/nc-seabox)** | Autonomous ML &amp; Production Deception Sensor (`v0.9.0`) | Active Tarpit, SQLite WAL Sink, Multi-Pod Ocean, `E247` Capability Ratchet, Live Aquarium WS |
@@ -44,5 +44,5 @@
 | **[`nomancry-inprod/showcase`](https://github.com/nomancry-inprod/showcase)** | Production reference applications | Zero-Trust AI Agent Sandbox (`uncertain[T]`, `Human.Approve`) &amp; Honey Encryption Deception Vault |
 | **[`nomancry-inprod/setup-nc`](https://github.com/nomancry-inprod/setup-nc)** | Official GitHub Action &amp; installers | `nomancry-inprod/setup-nc@v1`, `install.sh`, `install.ps1` (SHA-256 verified) |
 | **[`nomancry-inprod/homebrew-tap`](https://github.com/nomancry-inprod/homebrew-tap)** | Official Homebrew distribution | macOS and Linux tap |
-| **[`nomancry-inprod/registry`](https://github.com/nomancry-inprod/registry)** | Signed package registry | 41 distinct packages / 44 immutable ML-DSA-65 signed TOML records |
+| **[`nomancry-inprod/registry`](https://github.com/nomancry-inprod/registry)** | Signed package registry | 41 distinct packages / 45 immutable ML-DSA-65 signed TOML records |
 | **[`nomancry-inprod/scoop-bucket`](https://github.com/nomancry-inprod/scoop-bucket)** | Official Scoop distribution | Windows package bucket (plus WinGet manifest in `packaging/winget/`) |
