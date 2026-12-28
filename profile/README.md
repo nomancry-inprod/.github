@@ -12,7 +12,7 @@
   <a href="https://github.com/nomancry-inprod/crypt">Crypt Dialect</a> &middot;
   <a href="https://github.com/nomancry-inprod/snare">Snare</a> &middot;
   <a href="https://github.com/nomancry-inprod/thorn">Thorn</a> &middot;
-  <a href="https://github.com/nomancry-inprod/nc-veil">Veil</a> &middot;
+  <a href="https://github.com/nomancry-inprod/veil">Veil</a> &middot;
   <a href="https://github.com/nomancry-inprod/pit">Pit</a> &middot;
   <a href="https://github.com/nomancry-inprod/vein">Vein</a> &middot;
   <a href="https://github.com/nomancry-inprod/scar">Scar</a> &middot;
@@ -37,7 +37,7 @@
 | **[`nomancry-inprod/crypt`](https://github.com/nomancry-inprod/crypt)** | Private evolving acoustic dialect (`v0.3.0`) | `X-Wing` + `ML-DSA-65` envelopes, Honey Encryption decoys, forward-secrecy ratchet, 10% Rosetta Stone |
 | **[`nomancry-inprod/snare`](https://github.com/nomancry-inprod/snare)** | Autonomous ML &amp; Production Deception Sensor (`v0.9.0`) | Active Tarpit, SQLite WAL Sink, Multi-Pod Ocean, `E247` Capability Ratchet, Live Aquarium WS |
 | **[`nomancry-inprod/thorn`](https://github.com/nomancry-inprod/thorn)** | AI Agent &amp; MCP Capability Firewall (`v1.0.0`) | MCP JSON-RPC gateway, `untrusted[str]` taint gates, `secret[str]` canary, `linear AuditReceipt`, Honey Tarpit |
-| **[`nomancry-inprod/nc-veil`](https://github.com/nomancry-inprod/nc-veil)** | Zero-Oracle Secrets &amp; Lease Broker (`v0.1.0`) | Replaces `.env` with `HardwareKey` sealing, time-bounded `linear LeaseToken`, `E226` lure air-gap, Honey decoys |
+| **[`nomancry-inprod/veil`](https://github.com/nomancry-inprod/veil)** | Zero-trust secrets &amp; KMS daemon (`v0.2.0`) | Pure `.nc` (`linear struct SecretLease`), VeilQL, key rotation, transit encrypt/decrypt &amp; WAL replication |
 | **[`nomancry-inprod/pit`](https://github.com/nomancry-inprod/pit)** | Living Ecosystem &amp; Conservation Arena (`v0.1.0`) | `linear EnergyPacket` compile-time conservation, `trait CreatureBrain`, pure capturing closures, `rc_live() == 0` |
 | **[`nomancry-inprod/vein`](https://github.com/nomancry-inprod/vein)** | Zero-Trust Capability-Market Agent Swarm (`v0.1.0`) | Least-privilege `AgentNode` isolation, `linear TaskToken`, quorum closures, `uncertain[str]` escalation |
 | **[`nomancry-inprod/scar`](https://github.com/nomancry-inprod/scar)** | Tamper-Evident Audit &amp; Ledger Engine (`v0.2.0`) | `linear AssetPacket`, `ML-DSA-65` + BLAKE2b chain, SMT-LIB2 proof obligations, What-If replay SVG Diff |
