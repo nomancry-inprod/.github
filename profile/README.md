@@ -1,12 +1,4 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/y2k-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/y2k-light.png">
-    <img src="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/y2k-light.png" width="280" alt="Nomancry community logo">
-  </picture>
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/banner.jpg" alt="Nomancry (nc)" width="100%" />
 </p>
 
