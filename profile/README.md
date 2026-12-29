@@ -17,15 +17,15 @@ Systems programming language with static capability checks, linear types, contra
 | [scoop-bucket](https://github.com/nomancry-inprod/scoop-bucket) | Scoop manifest for Windows |
 | [.github](https://github.com/nomancry-inprod/.github) | Organization profile and brand assets |
 
-## Reference Infrastructure Stack
+## Reference Infrastructure Stack (`ncp-*`)
 
 Pure-`.nc` daemons demonstrating linear leases and capability isolation (optional standalone services, not required to use `nc`):
 
 | Repository | Port | Purpose |
 | :--- | :--- | :--- |
-| [strata](https://github.com/nomancry-inprod/strata) | `:7432` | Multi-model verifiable DB + native PostgreSQL v3 wire (`v0.9.0`) |
-| [conduit](https://github.com/nomancry-inprod/conduit) | `:7433` | Durable broker, WAL, pub/sub & DAG engine (`v1.0.0`) |
-| [veil](https://github.com/nomancry-inprod/veil) | `:7434` | Secrets vault with linear `SecretLease` (`v0.2.0`) |
-| [aegis](https://github.com/nomancry-inprod/aegis) | `:7435` | API gateway & WAF with linear `ConnLease` (`v0.2.0`) |
-| [pulse](https://github.com/nomancry-inprod/pulse) | `:7436` | Metrics, logs & alert collector (`v0.2.0`) |
-| [stash](https://github.com/nomancry-inprod/stash) | `:7437` | Content-addressed object store (`v0.2.0`) |
+| [ncp-db](https://github.com/nomancry-inprod/ncp-db) | `:7432` | Multi-model verifiable DB + native PostgreSQL v3 wire (`v0.9.0`) |
+| [ncp-broker](https://github.com/nomancry-inprod/ncp-broker) | `:7433` | Durable broker, WAL, pub/sub & DAG engine (`v1.0.0`) |
+| [ncp-vault](https://github.com/nomancry-inprod/ncp-vault) | `:7434` | Secrets vault with linear `SecretLease` (`v0.2.0`) |
+| [ncp-gateway](https://github.com/nomancry-inprod/ncp-gateway) | `:7435` | API gateway & WAF with linear `ConnLease` (`v0.2.0`) |
+| [ncp-metrics](https://github.com/nomancry-inprod/ncp-metrics) | `:7436` | Metrics, logs & alert collector (`v0.2.0`) |
+| [ncp-storage](https://github.com/nomancry-inprod/ncp-storage) | `:7437` | Content-addressed object store (`v0.2.0`) |
