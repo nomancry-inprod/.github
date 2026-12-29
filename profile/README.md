@@ -17,20 +17,6 @@ Systems programming language with static capability checks, linear types, contra
 | [scoop-bucket](https://github.com/nomancry-inprod/scoop-bucket) | Scoop manifest for Windows |
 | [.github](https://github.com/nomancry-inprod/.github) | Organization profile and brand assets |
 
-## Starter Template
-
-| Repository | Purpose |
-| :--- | :--- |
-| [nc-backend](https://github.com/nomancry-inprod/nc-backend) | Lean pure-`.nc` HTTP/1.1 API starter (`v0.4.0`) |
-
-## Packages
-
-| Repository | Purpose |
-| :--- | :--- |
-| [flint](https://github.com/nomancry-inprod/flint) | Deterministic edge MLP & WGSL kernels (`v0.3.0`) |
-| [crypt](https://github.com/nomancry-inprod/crypt) | X-Wing / ML-DSA-65 dialect & ratchet protocol (`v0.3.0`) |
-| [thorn](https://github.com/nomancry-inprod/thorn) | AI agent & MCP capability firewall (`v1.0.0`) |
-
 ## Reference Infrastructure Stack
 
 Pure-`.nc` daemons demonstrating linear leases and capability isolation (optional standalone services, not required to use `nc`):
