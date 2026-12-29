@@ -23,13 +23,12 @@ Pure-`.nc` daemons demonstrating linear leases and capability isolation (optiona
 
 ### Quickstart: write and read a greeting
 
-[**ncp-demo**](https://github.com/nomancry-inprod/ncp-demo) starts two local services, checks that an anonymous request gets HTTP 401, then writes and reads back a value. Install Git, Python 3.10+, Rust with Cargo and a C compiler. See the [build requirements](https://github.com/nomancry-inprod/ncp-demo#quickstart) for Windows and Linux.
+[**ncp-demo**](https://github.com/nomancry-inprod/ncp-demo) starts two local services, checks that an anonymous request gets HTTP 401, then writes and reads back a value. Install Git, NC 3.6.0 and a C compiler. See the [build requirements](https://github.com/nomancry-inprod/ncp-demo#quickstart) for Windows and Linux.
 
 ```sh
 git clone https://github.com/nomancry-inprod/ncp-demo.git
 cd ncp-demo
-python build.py
-python demo.py
+nc run --release demo.nc
 ```
 
 ```mermaid
