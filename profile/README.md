@@ -21,6 +21,29 @@ Systems programming language with static capability checks, linear types, contra
 
 Pure-`.nc` daemons demonstrating linear leases and capability isolation (optional standalone services, not required to use `nc`):
 
+### Quickstart: write and read a greeting
+
+[**ncp-demo**](https://github.com/nomancry-inprod/ncp-demo) starts two local services, checks that an anonymous request gets HTTP 401, then writes and reads back a value. Install Git, Python 3.10+, Rust with Cargo and a C compiler. See the [build requirements](https://github.com/nomancry-inprod/ncp-demo#quickstart) for Windows and Linux.
+
+```sh
+git clone https://github.com/nomancry-inprod/ncp-demo.git
+cd ncp-demo
+python build.py
+python demo.py
+```
+
+```mermaid
+flowchart LR
+    D["ncp-demo"] -->|"1. Check route"| G["ncp-gateway"]
+    G -->|"2. Return approved address"| D
+    D -->|"3. PUT then GET /kv/greeting"| B["ncp-db"]
+    B -->|"4. Sawasdee_nc"| D
+```
+
+Look for `PASS  PUT + GET /kv/greeting = Sawasdee_nc`. The demo uses temporary loopback ports and stops both services when it exits.
+
+### Standalone services and default ports
+
 | Repository | Port | Purpose |
 | :--- | :--- | :--- |
 | [ncp-db](https://github.com/nomancry-inprod/ncp-db) | `:7432` | Multi-model verifiable DB + native PostgreSQL v3 wire (`v0.9.0`) |
