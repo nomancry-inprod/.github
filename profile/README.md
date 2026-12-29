@@ -37,14 +37,15 @@ nc run --release demo.nc
 flowchart TD
     D["demo.nc"] <-->|"1. Lease DB token"| V["ncp-vault"]
     D <-->|"2. Check 401 and verify route"| G["ncp-gateway"]
-    D <-->|"3. Write and read greeting"| B["ncp-db"]
-    D -->|"4. Store greeting"| S["ncp-storage"]
-    D <-->|"5. Publish and consume object path"| Q["ncp-broker"]
-    S -->|"6. Read back by event path"| D
-    D <-->|"7. Set and check demo_delivered"| M["ncp-metrics"]
+    D <-->|"3. PUT and GET /kv/greeting"| B["ncp-db"]
+    D -->|"4. Revoke lease"| V
+    D -->|"5. Save greeting"| S["ncp-storage"]
+    D <-->|"6. Publish and consume object path"| Q["ncp-broker"]
+    S -->|"7. Read back by event path"| D
+    D <-->|"8. Set and check demo_delivered"| M["ncp-metrics"]
 ```
 
-Look for `PASS  Metrics demo_delivered = 1`. The [NC runner](https://github.com/nomancry-inprod/ncp-demo/blob/main/demo.nc) contacts the DB directly after checking the gateway decision. It stops all six services after the checks.
+The [NC runner](https://github.com/nomancry-inprod/ncp-demo#request-flow) checks the gateway decision and calls the DB directly. It records `PASS  Metrics demo_delivered = 1` only after the stored bytes match the greeting. The demo picks temporary loopback ports and stops all six services on completion.
 
 ### Standalone services and default ports
 
