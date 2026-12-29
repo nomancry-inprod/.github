@@ -58,41 +58,41 @@
   <!-- Layer 1: Security & Secrets (Col 1) -->
   <text class="tag" x="45" y="242">SECURITY &amp; SECRETS</text>
   <rect class="box" x="45" y="250" width="240" height="62" rx="3"/>
-  <text class="title" x="61" y="276">nc-glassbox</text>
+  <text class="title" x="61" y="276">thorn</text>
   <text class="sub" x="61" y="296">MCP Capability Firewall &amp; Tarpit</text>
 
   <rect class="box" x="45" y="324" width="240" height="62" rx="3"/>
-  <text class="title" x="61" y="350">nc-veil</text>
+  <text class="title" x="61" y="350">veil</text>
   <text class="sub" x="61" y="370">HardwareKey &amp; LeaseToken Broker</text>
 
   <!-- Layer 2: Deception & Dialect (Col 2) -->
   <text class="tag" x="335" y="242">DECEPTION &amp; COMMS</text>
   <rect class="box" x="335" y="250" width="240" height="62" rx="3"/>
-  <text class="title" x="351" y="276">nc-seabox</text>
+  <text class="title" x="351" y="276">snare</text>
   <text class="sub" x="351" y="296">Autonomous ML Deception Sensor</text>
 
   <rect class="box" x="335" y="324" width="240" height="62" rx="3"/>
-  <text class="title" x="351" y="350">nc-sonar</text>
+  <text class="title" x="351" y="350">crypt</text>
   <text class="sub" x="351" y="370">X-Wing + ML-DSA-65 Evolving Dialect</text>
 
   <!-- Layer 3: ML & Agents (Col 3) -->
   <text class="tag" x="625" y="242">VERIFIABLE ML &amp; SWARMS</text>
   <rect class="box" x="625" y="250" width="240" height="62" rx="3"/>
-  <text class="title" x="641" y="276">nc-shoal</text>
+  <text class="title" x="641" y="276">flint</text>
   <text class="sub" x="641" y="296">Deterministic ML &amp; SGD Contracts</text>
 
   <rect class="box" x="625" y="324" width="240" height="62" rx="3"/>
-  <text class="title" x="641" y="350">nc-mycelium</text>
+  <text class="title" x="641" y="350">vein</text>
   <text class="sub" x="641" y="370">Zero-Trust TaskToken Agent Swarm</text>
 
   <!-- Layer 4: Audit & Conservation (Col 4) -->
   <text class="tag" x="915" y="242">REPLAY &amp; CONSERVATION</text>
   <rect class="box" x="915" y="250" width="240" height="62" rx="3"/>
-  <text class="title" x="931" y="276">nc-amber</text>
+  <text class="title" x="931" y="276">scar</text>
   <text class="sub" x="931" y="296">ML-DSA-65 Ledger &amp; What-If Replay</text>
 
   <rect class="box" x="915" y="324" width="240" height="62" rx="3"/>
-  <text class="title" x="931" y="350">nc-terrarium</text>
+  <text class="title" x="931" y="350">retired</text>
   <text class="sub" x="931" y="370">Linear EnergyPacket Arena</text>
 
   <!-- Distribution & Registry Row -->

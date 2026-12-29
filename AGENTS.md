@@ -1,4 +1,4 @@
-# AGENTS.md — Working Guide for AI Agents on `nomancry-inprod/.github`
+# AGENTS.md: Working Guide for AI Agents on `nomancry-inprod/.github`
 
 `nomancry-inprod/.github` hosts the organization profile (`profile/README.md`) and shared brand/architecture visuals for the **[Nomancry (NC)](https://github.com/nomancry-inprod/nomancry)** ecosystem.
 

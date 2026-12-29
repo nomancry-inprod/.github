@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/banner.jpg" alt="Nomancry (NC) — AI-Native Systems & Provable Security" width="100%">
+  <img src="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/banner.jpg" alt="Nomancry (NC), AI-Native Systems & Provable Security" width="100%">
 </p>
 
-<h2 align="center">Nomancry (NC) — Zero-Panic AI-Native Systems &amp; Provable Security</h2>
+<h2 align="center">Nomancry (NC), Zero-Panic AI-Native Systems &amp; Provable Security</h2>
 
 <p align="center">
   <a href="https://github.com/nomancry-inprod/nomancry">NC</a> &middot;
