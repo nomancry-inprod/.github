@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/logo-y2k.png" width="280" alt="Nomancry community logo">
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/banner.jpg" alt="Nomancry (nc)" width="100%" />
 </p>
 
