@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/orbit-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/orbit-light.png">
-    <img src="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/orbit-light.png" width="280" alt="Nomancry community logo">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/y2k-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/y2k-light.png">
+    <img src="https://raw.githubusercontent.com/nomancry-inprod/.github/main/profile/assets/brand/y2k-light.png" width="280" alt="Nomancry community logo">
   </picture>
 </p>
 
