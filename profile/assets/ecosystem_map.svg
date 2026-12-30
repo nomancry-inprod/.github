@@ -52,7 +52,7 @@
   <!-- Core Box: nc -->
   <rect class="box-core" x="340" y="85" width="520" height="100" rx="4"/>
   <text class="tag" x="364" y="110">CORE COMPILER &amp; RUNTIME</text>
-  <text class="title" x="364" y="136">nomancry-inprod/nomancry  (v3.6.0)</text>
+  <text class="title" x="364" y="136">nomancry-inprod/nomancry  (v4.4.0)</text>
   <text class="sub" x="364" y="160">Zero-dep Rust · ISO C99 + Cranelift JIT · uses [...] Capabilities · PQC · WASM/WASI · 12-Tool MCP</text>
 
   <!-- Layer 1: Security & Secrets (Col 1) -->
