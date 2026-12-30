@@ -31,7 +31,7 @@ Pure-`.nc` daemons demonstrating linear leases and capability isolation (optiona
 
 ### Quickstart: run all six services
 
-[**ncp-demo**](https://github.com/nomancry-inprod/ncp-demo) builds and starts all six services on loopback. One NC program writes a greeting, stores it as an object and checks delivery through a broker event. Install Git, NC 4.4.0 and a C compiler. See the [Windows and Linux requirements](https://github.com/nomancry-inprod/ncp-demo#quickstart).
+[**ncp-demo**](https://github.com/nomancry-inprod/ncp-demo) builds and starts all six services on loopback. One NC program writes a greeting, stores it as an object and checks delivery through a broker event. Install Git, NC 0.0.41 and a C compiler. See the [Windows and Linux requirements](https://github.com/nomancry-inprod/ncp-demo#quickstart).
 
 ```sh
 git clone https://github.com/nomancry-inprod/ncp-demo.git

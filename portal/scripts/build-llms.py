@@ -19,7 +19,7 @@ CANONICAL_SITE = "https://docs.nomancry.dev"
 DEFAULT_ORG = "nomancry-inprod"
 
 DIATAXIS_LINKS = [
-    ("Tutorials", f"{CANONICAL_SITE}/tutorials/", "Guided end-to-end onboarding for nc v4.4.0"),
+    ("Tutorials", f"{CANONICAL_SITE}/tutorials/", "Guided end-to-end onboarding for nc v0.0.41"),
     ("How-To Guides", f"{CANONICAL_SITE}/how-to/", "Task-focused operational recipes"),
     ("Reference", f"{CANONICAL_SITE}/reference/", "CLI commands, APIs, schemas, and contracts"),
     ("Explanation", f"{CANONICAL_SITE}/explanation/", "Architecture, capability model, and trade-offs"),
@@ -30,7 +30,7 @@ DIATAXIS_LINKS = [
 
 def render_llms_txt(manifest: dict) -> tuple[str, int]:
     repos = manifest.get("repos", [])
-    core_version = manifest.get("core_version", "v4.4.0")
+    core_version = manifest.get("core_version", "v0.0.41")
     reg = manifest.get("registry", {})
     signed = reg.get("signed_records", 58)
     pkgs = reg.get("packages", 47)

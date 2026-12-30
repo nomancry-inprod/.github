@@ -11,7 +11,7 @@ This reference catalogs the 21 canonical repositories tracked by [`docs/manifest
 
 | Repository | Version | `llms.txt` Path | Glossary | ADRs | Role |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `nomancry-inprod/nomancry` | `v4.4.0` | `docs/llms.txt` | `GLOSSARY.md` | `docs/decisions/` | `nc` compiler, runtime, and stdlib (zero-dep Rust + strict ISO C99 backend) |
+| `nomancry-inprod/nomancry` | `v0.0.41` | `docs/llms.txt` | `GLOSSARY.md` | `docs/decisions/` | `nc` compiler, runtime, and stdlib (zero-dep Rust + strict ISO C99 backend) |
 | `nomancry-inprod/.github` | `main` | `llms.txt` | `docs/GLOSSARY-MAP.md` | `docs/rfcs/` | Org-wide CI workflows, doc linter, doctest runner, RFCs, and this Starlight portal |
 | `nomancry-inprod/registry` | `main` | `llms.txt` | `GLOSSARY.md` | `docs/decisions/` | Immutable **ML-DSA-65** signed package index (**58 signed records / 47 packages**) |
 
@@ -50,9 +50,9 @@ All six daemons are written in pure `.nc`, bind sequential localhost ports `:743
 | `ncp-metrics` | `nomancry-inprod/ncp-metrics` | `v0.2.0` | `:7436` | Delimiter-safe append-only audit WAL (no destructive `/compact`) | Prometheus parser, PQL, alert rules |
 | `ncp-storage` | `nomancry-inprod/ncp-storage` | `v0.2.0` | `:7437` | Atomic `POST /compact` | Content-addressed encrypted blobs, AEAD, presigned tokens, `owner.stash` fencing |
 
-## Post-`v4.4.0` `main` Highlights (Unreleased)
+## Post-`v0.0.41` `main` Highlights (Unreleased)
 
-`nomancry` `main` (`b0611ce`, ahead of release tag `v4.4.0`) adds Pythonic ergonomics (direct `nc <file.nc>` and `nc -c`/`--eval` with forwarded policy flags, `with` context managers, list and range comprehensions, negative `vec[T]` indexing, map/dict literals, default params/keyword args, and tuple returns/destructuring) alongside runtime performance Waves 1-8 (PR #85).
+`nomancry` `main` (`b0611ce`, ahead of release tag `v0.0.41`) adds Pythonic ergonomics (direct `nc <file.nc>` and `nc -c`/`--eval` with forwarded policy flags, `with` context managers, list and range comprehensions, negative `vec[T]` indexing, map/dict literals, default params/keyword args, and tuple returns/destructuring) alongside runtime performance Waves 1-8 (PR #85).
 
 ## Registry Baseline
 
@@ -67,7 +67,7 @@ All six daemons are written in pure `.nc`, bind sequential localhost ports `:743
 | Segment | Meaning | Example |
 | :--- | :--- | :--- |
 | `MAJOR` | Breaking language, wire-protocol, or storage-format change requiring explicit migration | `v4.0.0` → `v5.0.0` |
-| `FEATURE` | Backward-compatible feature, query operator, or daemon endpoint addition | `v4.3.0` → `v4.4.0` |
+| `FEATURE` | Backward-compatible feature, query operator, or daemon endpoint addition | `v4.3.0` → `v0.0.41` |
 | `HOTFIX` | Backward-compatible bug fix, security patch, or documentation/CI alignment | `v0.2.0` → `v0.2.1` |
 
 ## Capability Keystone Design Tokens

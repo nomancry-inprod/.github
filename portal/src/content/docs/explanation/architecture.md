@@ -9,7 +9,7 @@ The **NC Ecosystem** favors explicit invariants over implicit runtime magic. Fou
 
 ## 1. Zero-Dependency Rust Frontend + Strict ISO C99 Backend
 
-The `nc` compiler (`nomancry-inprod/nomancry` `v4.4.0`) splits compilation into two intentionally conservative layers:
+The `nc` compiler (`nomancry-inprod/nomancry` `v0.0.41`) splits compilation into two intentionally conservative layers:
 
 - **Zero-dependency Rust frontend:** Avoids transitive supply-chain churn and keeps builds reproducible across Linux, macOS, and Windows toolchains (`setup-nc`, `homebrew-tap`, `scoop-bucket`).
 - **Strict ISO C99 backend:** Emits portable, auditable C99 with well-defined lifetimes and `defer`-backed resource cleanup. Any platform with a standard C99 compiler can inspect, sanitize (ASan/UBSan), and run the generated binary without pulling in an opaque JIT or garbage collector.

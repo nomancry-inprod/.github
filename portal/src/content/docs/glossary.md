@@ -5,7 +5,7 @@ description: "Cross-bounded-context terminology across nomancry, registry, and a
 
 Some domain words appear across multiple `nomancry-inprod` repositories with distinct meanings. Use this map whenever writing cross-repo documentation, RFCs, or agent instructions.
 
-| Term | `nomancry` (`v4.4.0`) | `registry` (58 records) | `ncp-db` (`:7432`) | `ncp-broker` (`:7433`) | `ncp-vault` (`:7434`) | `ncp-gateway` (`:7435`) | `ncp-metrics` (`:7436`) | `ncp-storage` (`:7437`) |
+| Term | `nomancry` (`v0.0.41`) | `registry` (58 records) | `ncp-db` (`:7432`) | `ncp-broker` (`:7433`) | `ncp-vault` (`:7434`) | `ncp-gateway` (`:7435`) | `ncp-metrics` (`:7436`) | `ncp-storage` (`:7437`) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Record** | Structured data value or AST node | Immutable ML-DSA-65 signed `.toml` manifest | Verifiable WAL entry | Durable log message | Encrypted secret version | Append-only `ACCESS` WAL event | Append-only audit WAL event | Object metadata entry |
 | **Lease** | Linear resource handle (e.g., `ConnLease`, `SecretLease`) | Not applicable | Transaction / lock scope | Consumer acknowledgement window | Linear `SecretLease` for decrypted secret | Linear `ConnLease` for socket cleanup | Not applicable | Presigned time-bounded access token |

@@ -1,18 +1,18 @@
 ---
 title: Getting Started with nc
-description: Install nc v4.4.0, write a small program with pre/post contracts, defer, and FakeClock injection, then run nc check, nc test, and nc build.
+description: Install nc v0.0.41, write a small program with pre/post contracts, defer, and FakeClock injection, then run nc check, nc test, and nc build.
 ---
 
-In this tutorial, you will install `nc v4.4.0`, create a small `.nc` program that uses `pre`/`post` contracts, `defer`, and `provide { FakeClock }`, and run it through `nc check`, `nc test`, and `nc build`.
+In this tutorial, you will install `nc v0.0.41`, create a small `.nc` program that uses `pre`/`post` contracts, `defer`, and `provide { FakeClock }`, and run it through `nc check`, `nc test`, and `nc build`.
 
-## 1. Install `nc v4.4.0`
+## 1. Install `nc v0.0.41`
 
 ### Option A: `setup-nc` (GitHub Actions / Shell)
 
 ```yaml
 - uses: nomancry-inprod/setup-nc@main
   with:
-    version: "4.4.0"
+    version: "0.0.41"
 ```
 
 ### Option B: `homebrew-tap` (macOS and Linux)
