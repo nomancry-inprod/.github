@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 import sys
 
-EXPECTED_REPO_COUNT = 15
+EXPECTED_REPO_COUNT = 21
 PORTAL_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MANIFEST = PORTAL_ROOT.parent / "docs" / "manifest.json"
 DEFAULT_OUTPUT = PORTAL_ROOT / "public" / "llms.txt"
@@ -24,7 +24,7 @@ DIATAXIS_LINKS = [
     ("Reference", f"{CANONICAL_SITE}/reference/", "CLI commands, APIs, schemas, and contracts"),
     ("Explanation", f"{CANONICAL_SITE}/explanation/", "Architecture, capability model, and trade-offs"),
     ("RFCs", f"{CANONICAL_SITE}/rfcs/", "Cross-repo design proposals"),
-    ("Glossary Map", f"{CANONICAL_SITE}/glossary/", "Canonical terminology across all 15 repos"),
+    ("Glossary Map", f"{CANONICAL_SITE}/glossary/", "Canonical terminology across all 21 repos"),
 ]
 
 

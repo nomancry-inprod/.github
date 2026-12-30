@@ -8,6 +8,7 @@
 - [setup-nc](https://github.com/nomancry-inprod/setup-nc): Installer scripts and GitHub Action for pinning `nc`
 - [homebrew-tap](https://github.com/nomancry-inprod/homebrew-tap): Homebrew formula for macOS/Linux
 - [scoop-bucket](https://github.com/nomancry-inprod/scoop-bucket): Scoop manifest for Windows
+- [ncp-deploy](https://github.com/nomancry-inprod/ncp-deploy): Container, systemd, and Kubernetes staging manifests
 - [.github](https://github.com/nomancry-inprod/.github): Org profile, shared doc templates (`docs/templates/`), reusable `docs-check.yml`, and linters (`scripts/`)
 
 ## Reference Infrastructure Stack (`ncp-*`)
@@ -22,6 +23,11 @@
 - [ncp-skills](https://github.com/nomancry-inprod/ncp-skills): Installable AI agent skills for NC
 - [ncp-benchmark](https://github.com/nomancry-inprod/ncp-benchmark): Reproducible benchmark suite
 - [ncp-demo](https://github.com/nomancry-inprod/ncp-demo): Full 6-daemon reference stack demo
+- [ncp-products](https://github.com/nomancry-inprod/ncp-products): Legacy ISO C99 turnkey daemons (`nc-*`)
+- [ncp-packages](https://github.com/nomancry-inprod/ncp-packages): Collection of 103 ecosystem and integration packages
+- [ncp-examples](https://github.com/nomancry-inprod/ncp-examples): Reference applications, starter kits, and showcase examples
+- [nc-tasks-app](https://github.com/nomancry-inprod/nc-tasks-app): NC + React + TypeScript + WASM starter template
+- [nc-playground](https://github.com/nomancry-inprod/nc-playground): Browser playground and WASM smoke tests
 
 ## Documentation Standards
 - [Org Templates](https://github.com/nomancry-inprod/.github/tree/main/docs/templates): Standard `README.md`, `GLOSSARY.md`, `STABILITY.md`, `ADR-TEMPLATE.md`, `RFC-TEMPLATE.md`, `AGENTS.md`, `llms.txt`
