@@ -1,0 +1,28 @@
+# Nomancry (`nc`) Ecosystem — Organization Docs Index
+
+> Zero-dependency systems programming language (`nc` v4.4.0) compiling to strict ISO C99, plus a 6-daemon pure-`.nc` infrastructure stack (`ncp-*`) and an ML-DSA-65 signed package registry.
+
+## Core & Distribution
+- [nomancry](https://github.com/nomancry-inprod/nomancry): Compiler, runtime, stdlib (`v4.4.0`), `SPEC.md`, `STABILITY.md`, `GLOSSARY.md`
+- [registry](https://github.com/nomancry-inprod/registry): Immutable ML-DSA-65 signed package index (52 signed records / 41 packages)
+- [setup-nc](https://github.com/nomancry-inprod/setup-nc): Installer scripts and GitHub Action for pinning `nc`
+- [homebrew-tap](https://github.com/nomancry-inprod/homebrew-tap): Homebrew formula for macOS/Linux
+- [scoop-bucket](https://github.com/nomancry-inprod/scoop-bucket): Scoop manifest for Windows
+- [.github](https://github.com/nomancry-inprod/.github): Org profile, shared doc templates (`docs/templates/`), reusable `docs-check.yml`, and linters (`scripts/`)
+
+## Reference Infrastructure Stack (`ncp-*`)
+- [ncp-db](https://github.com/nomancry-inprod/ncp-db): `:7432` (`v0.9.0`) — Verifiable multi-model DB with native PostgreSQL v3 wire server
+- [ncp-broker](https://github.com/nomancry-inprod/ncp-broker): `:7433` (`v1.0.0`) — Durable message broker, WAL, pub/sub & DAG engine
+- [ncp-vault](https://github.com/nomancry-inprod/ncp-vault): `:7434` (`v0.2.0`) — Secrets & KMS vault with VeilQL and atomic `/compact`
+- [ncp-gateway](https://github.com/nomancry-inprod/ncp-gateway): `:7435` (`v0.2.0`) — Reverse proxy & policy engine with append-only audit WAL
+- [ncp-metrics](https://github.com/nomancry-inprod/ncp-metrics): `:7436` (`v0.2.0`) — Metrics & alert collector with append-only audit WAL
+- [ncp-storage](https://github.com/nomancry-inprod/ncp-storage): `:7437` (`v0.2.0`) — Content-addressed encrypted object store with atomic `/compact`
+
+## Tooling & Showcase
+- [ncp-skills](https://github.com/nomancry-inprod/ncp-skills): Installable AI agent skills for NC
+- [ncp-benchmark](https://github.com/nomancry-inprod/ncp-benchmark): Reproducible benchmark suite
+- [ncp-demo](https://github.com/nomancry-inprod/ncp-demo): Full 6-daemon reference stack demo
+
+## Documentation Standards
+- [Org Templates](https://github.com/nomancry-inprod/.github/tree/main/docs/templates): Standard `README.md`, `GLOSSARY.md`, `STABILITY.md`, `ADR-TEMPLATE.md`, `RFC-TEMPLATE.md`, `AGENTS.md`, `llms.txt`
+- [Reusable Docs CI](https://github.com/nomancry-inprod/.github/blob/main/.github/workflows/docs-check.yml): Automated brand, port, link, and Git drift checks

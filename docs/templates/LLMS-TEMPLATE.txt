@@ -1,0 +1,10 @@
+# `<repo-name>` (`vX.Y.Z`)
+
+> Concise 1-sentence summary of what this repository provides in the Nomancry (`nc`) ecosystem.
+
+## Primary Links
+- [README](README.md): Quick start, commands, and architecture overview
+- [Glossary](GLOSSARY.md): Pure domain terminology and invariants
+- [Stability Policy](STABILITY.md): `MAJOR.FEATURE.HOTFIX` guarantees
+- [Architecture Decisions](docs/decisions/): Accepted ADRs
+- [Agent Guide](AGENTS.md): Build, test, and contribution invariants for AI coding agents
