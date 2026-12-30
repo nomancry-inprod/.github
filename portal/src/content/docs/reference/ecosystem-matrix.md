@@ -1,11 +1,11 @@
 ---
 title: Ecosystem Matrix
-description: Verified inventory of all 15 nomancry-inprod repositories, ncp-* daemon ports, versioning rules, registry invariants, and Capability Keystone design tokens.
+description: Verified inventory of all 21 nomancry-inprod repositories, ncp-* daemon ports, versioning rules, registry invariants, and Capability Keystone design tokens.
 sidebar:
   order: 1
 ---
 
-This reference catalogs the 15 canonical repositories tracked by [`docs/manifest.json`](https://github.com/nomancry-inprod/.github/blob/main/docs/manifest.json) for the **NC Ecosystem** (`nomancry-inprod`). Every entry reflects live repository metadata, `llms.txt` coverage, glossary placement, and ADR tracking.
+This reference catalogs the 21 canonical repositories tracked by [`docs/manifest.json`](https://github.com/nomancry-inprod/.github/blob/main/docs/manifest.json) for the **NC Ecosystem** (`nomancry-inprod`). Every entry reflects live repository metadata, `llms.txt` coverage, glossary placement, and ADR tracking.
 
 ## Core Repositories (3)
 
@@ -15,21 +15,27 @@ This reference catalogs the 15 canonical repositories tracked by [`docs/manifest
 | `nomancry-inprod/.github` | `main` | `llms.txt` | `docs/GLOSSARY-MAP.md` | `docs/rfcs/` | Org-wide CI workflows, doc linter, doctest runner, RFCs, and this Starlight portal |
 | `nomancry-inprod/registry` | `main` | `llms.txt` | `GLOSSARY.md` | `docs/decisions/` | Immutable **ML-DSA-65** signed package index (**58 signed records / 47 packages**) |
 
-## Distribution Repositories (3)
+## Distribution & Deployment Repositories (4)
 
 | Repository | Version | `llms.txt` Path | Role |
 | :--- | :--- | :--- | :--- |
 | `nomancry-inprod/setup-nc` | `main` | `llms.txt` | GitHub Action and CI bootstrap installer for `nc` |
 | `nomancry-inprod/homebrew-tap` | `main` | `llms.txt` | Homebrew formula tap for macOS and Linux installations |
 | `nomancry-inprod/scoop-bucket` | `main` | `llms.txt` | Scoop manifest bucket for Windows installations |
+| `nomancry-inprod/ncp-deploy` | `main` | `llms.txt` | Container, systemd, and Kubernetes staging manifests |
 
-## Tooling & Showcase Repositories (3)
+## Tooling, Packages & Showcase Repositories (8)
 
 | Repository | Version | `llms.txt` Path | Role |
 | :--- | :--- | :--- | :--- |
 | `nomancry-inprod/ncp-skills` | `main` | `llms.txt` | Agent skill definitions and integration guides |
 | `nomancry-inprod/ncp-benchmark` | `main` | `llms.txt` | Cross-runtime and daemon benchmark harnesses |
 | `nomancry-inprod/ncp-demo` | `main` | `llms.txt` | End-to-end sample applications using the `ncp-*` stack |
+| `nomancry-inprod/ncp-products` | `main` | `llms.txt` | Legacy ISO C99 turnkey daemons (`nc-*`) |
+| `nomancry-inprod/ncp-packages` | `main` | `llms.txt` | Collection of 103 ecosystem and integration packages |
+| `nomancry-inprod/ncp-examples` | `main` | `llms.txt` | Reference applications, starter kits, and showcase examples |
+| `nomancry-inprod/nc-tasks-app` | `main` | `llms.txt` | `nc` + React + TypeScript + WASM starter template |
+| `nomancry-inprod/nc-playground` | `main` | `llms.txt` | Browser playground and WASM smoke tests |
 
 ## Pure-`.nc` Daemons (6)
 
@@ -43,6 +49,10 @@ All six daemons are written in pure `.nc`, bind sequential localhost ports `:743
 | `ncp-gateway` | `nomancry-inprod/ncp-gateway` | `v0.2.0` | `:7435` | Append-only `ACCESS` WAL (no destructive `/compact`) | Reverse proxy, fail-closed policy engine, AQL, linear `ConnLease` |
 | `ncp-metrics` | `nomancry-inprod/ncp-metrics` | `v0.2.0` | `:7436` | Delimiter-safe append-only audit WAL (no destructive `/compact`) | Prometheus parser, PQL, alert rules |
 | `ncp-storage` | `nomancry-inprod/ncp-storage` | `v0.2.0` | `:7437` | Atomic `POST /compact` | Content-addressed encrypted blobs, AEAD, presigned tokens, `owner.stash` fencing |
+
+## Post-`v4.4.0` `main` Highlights (Unreleased)
+
+`nomancry` `main` (`b0611ce`, ahead of release tag `v4.4.0`) adds Pythonic ergonomics (direct `nc <file.nc>` and `nc -c`/`--eval` with forwarded policy flags, `with` context managers, list and range comprehensions, negative `vec[T]` indexing, map/dict literals, default params/keyword args, and tuple returns/destructuring) alongside runtime performance Waves 1-8 (PR #85).
 
 ## Registry Baseline
 
