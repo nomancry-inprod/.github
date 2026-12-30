@@ -11,6 +11,12 @@ Systems programming language with static capability checks, linear types, contra
 | Repository | Purpose |
 | :--- | :--- |
 | [nomancry](https://github.com/nomancry-inprod/nomancry) | Compiler, runtime, and 15 built-in stdlib modules |
+| [ncp-packages](https://github.com/nomancry-inprod/ncp-packages) | 103 standalone ecosystem packages |
+| [ncp-examples](https://github.com/nomancry-inprod/ncp-examples) | Example projects and kits |
+| [ncp-products](https://github.com/nomancry-inprod/ncp-products) | Standalone daemon products extracted from `nomancry` |
+| [ncp-deploy](https://github.com/nomancry-inprod/ncp-deploy) | Docker, systemd, and Kubernetes staging manifests |
+| [nc-playground](https://github.com/nomancry-inprod/nc-playground) | Browser playground for `nc` |
+| [nc-tasks-app](https://github.com/nomancry-inprod/nc-tasks-app) | Minimal starter app: `nc` API + WASM validators + React/TypeScript |
 | [registry](https://github.com/nomancry-inprod/registry) | ML-DSA-65 signed package registry |
 | [setup-nc](https://github.com/nomancry-inprod/setup-nc) | Cross-platform installer action (`nomancry-inprod/setup-nc@v1`) with `audit-pr` gate |
 | [ncp-skills](https://github.com/nomancry-inprod/ncp-skills) | Agent Skills (`SKILL.md` + `llms.txt`) for AI coding agents working with `nc` |
