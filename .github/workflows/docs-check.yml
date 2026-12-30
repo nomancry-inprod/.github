@@ -1,5 +1,8 @@
 name: docs-check
 
+permissions:
+  contents: read
+
 on:
   workflow_call:
     inputs:
@@ -18,6 +21,16 @@ on:
         required: false
         type: boolean
         default: false
+      run_doctests:
+        description: "Run run-nc-doctests.py when nc snippets exist and nc is in PATH"
+        required: false
+        type: boolean
+        default: true
+      require_nc:
+        description: "Fail if nc snippets exist but nc binary is missing"
+        required: false
+        type: boolean
+        default: false
 
 jobs:
   docs-hygiene:
@@ -26,6 +39,7 @@ jobs:
       - name: Checkout target repository (full history for drift check)
         uses: actions/checkout@v4
         with:
+          persist-credentials: false
           fetch-depth: 0
 
       - name: Checkout shared org scripts
@@ -33,21 +47,75 @@ jobs:
         with:
           repository: nomancry-inprod/.github
           path: .org-scripts
+          persist-credentials: false
           sparse-checkout: scripts
 
-      - name: Lint documentation (brand, ports, relative links)
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Lint documentation (brand, ports, relative links, CRLF-safe)
+        env:
+          INPUT_PATHS: ${{ inputs.paths }}
         run: |
-          existing=()
-          for p in ${{ inputs.paths }}; do
-            [ -e "$p" ] && existing+=("$p")
-          done
-          python3 .org-scripts/scripts/lint-docs.py "${existing[@]}"
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, pathlib, shlex, subprocess, sys
+          raw = os.environ.get("INPUT_PATHS", "README.md docs/ GLOSSARY.md llms.txt")
+          existing = [p for p in shlex.split(raw) if pathlib.Path(p).exists()]
+          if not existing:
+              print("lint-docs: no matching paths; skipping")
+              sys.exit(0)
+          sys.exit(subprocess.call(["python3", ".org-scripts/scripts/lint-docs.py", "--", *existing]))
+          PY
 
       - name: Check Git-based documentation drift
-        if: hashFiles(inputs.drift_map) != ''
+        env:
+          DRIFT_MAP: ${{ inputs.drift_map }}
+          STRICT_DRIFT: ${{ inputs.strict_drift }}
         run: |
+          set -euo pipefail
+          if [ ! -f "$DRIFT_MAP" ]; then
+            echo "check-doc-drift: no drift map at $DRIFT_MAP; skipping"
+            exit 0
+          fi
           flag=""
-          if [ "${{ inputs.strict_drift }}" = "true" ]; then
+          if [ "$STRICT_DRIFT" = "true" ]; then
             flag="--strict"
           fi
-          bash .org-scripts/scripts/check-doc-drift.sh "${{ inputs.drift_map }}" "$flag"
+          bash .org-scripts/scripts/check-doc-drift.sh "$DRIFT_MAP" "$flag"
+
+      - name: Run NC doctests (if enabled and snippets exist)
+        if: inputs.run_doctests
+        env:
+          INPUT_PATHS: ${{ inputs.paths }}
+          REQUIRE_NC: ${{ inputs.require_nc }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, pathlib, re, shlex, shutil, subprocess, sys
+          fence = re.compile(r"^\s*(?:```|~~~)\s*nc(?:\s|$)", re.MULTILINE)
+          paths = [p for p in shlex.split(os.environ.get("INPUT_PATHS", "README.md docs/")) if pathlib.Path(p).exists()]
+          has_snippets = False
+          for raw in paths:
+              p = pathlib.Path(raw)
+              files = [p] if p.is_file() else list(p.rglob("*.md")) if p.is_dir() else []
+              for f in files:
+                  text = f.read_text(encoding="utf-8", errors="replace").replace("\r\n", "\n")
+                  if fence.search(text):
+                      has_snippets = True
+                      break
+              if has_snippets:
+                  break
+          if not has_snippets:
+              print("run-nc-doctests: no ```nc snippets found; skipping")
+              sys.exit(0)
+          if shutil.which("nc") is None:
+              if os.environ.get("REQUIRE_NC", "false") == "true":
+                  print("::error::nc snippets found, but 'nc' binary is not installed.", file=sys.stderr)
+                  sys.exit(1)
+              print("::warning::Skipping nc doctests: 'nc' binary not in PATH.")
+              sys.exit(0)
+          sys.exit(subprocess.call(["python3", ".org-scripts/scripts/run-nc-doctests.py", "--", *paths]))
+          PY

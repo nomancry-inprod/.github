@@ -1,0 +1,45 @@
+---
+title: Nomancry (NC) Docs
+description: Unified documentation portal for nc v4.4.0, six ncp-* daemons, and the ML-DSA-65 signed registry.
+template: splash
+hero:
+  title: Nomancry (NC) Ecosystem
+  tagline: Zero-dependency systems language (nc v4.4.0), six pure-.nc infrastructure daemons (:7432–:7437), and 58 ML-DSA-65 signed records across 47 packages.
+  actions:
+    - text: Start with Tutorials
+      link: /tutorials/
+      icon: right-arrow
+      variant: primary
+    - text: Browse Reference
+      link: /reference/
+      icon: open-book
+      variant: secondary
+---
+
+import { Badge, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<CardGrid>
+  <Card title="nc v4.4.0" icon="rocket">
+    Zero-dependency Rust compiler emitting strict ISO C99 with `pre`/`post` contracts, `defer`, `provide`, and built-in `nc_reflex`.
+  </Card>
+  <Card title="6 ncp-* Daemons" icon="setting">
+    `ncp-db` `:7432` <Badge text="v0.9.0" variant="note" />, `ncp-broker` `:7433` <Badge text="v1.0.0" variant="success" />, `ncp-vault` `:7434`, `ncp-gateway` `:7435`, `ncp-metrics` `:7436`, `ncp-storage` `:7437` <Badge text="v0.2.0" variant="caution" />.
+  </Card>
+  <Card title="Signed Registry" icon="approve-check">
+    Immutable Git index with <Badge text="58 records" variant="success" /> across <Badge text="47 packages" variant="note" />, verified offline with FIPS 204 ML-DSA-65.
+  </Card>
+  <Card title="AI-Native Index" icon="document">
+    Static Pagefind search paired with [`/llms.txt`](/llms.txt) v2.1 covering all 15 `nomancry-inprod` repositories.
+  </Card>
+</CardGrid>
+
+## Explore by Section
+
+<CardGrid>
+  <LinkCard title="Tutorials" description="Step-by-step onboarding from install to your first verified nc workflow." href="/tutorials/" />
+  <LinkCard title="How-To Guides" description="Focused operational recipes for daemons, signing, and CI." href="/how-to/" />
+  <LinkCard title="Reference" description="CLI flags, wire protocols, OpenAPI specs, and port matrices." href="/reference/" />
+  <LinkCard title="Explanation" description="Capability model, trust boundaries, and architectural trade-offs." href="/explanation/" />
+  <LinkCard title="RFCs" description="Cross-repo design proposals governing the 15-repo ecosystem." href="/rfcs/" />
+  <LinkCard title="Glossary Map" description="Canonical terminology across bounded contexts." href="/glossary/" />
+</CardGrid>
