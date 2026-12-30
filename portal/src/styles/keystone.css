@@ -1,0 +1,87 @@
+/* Capability Keystone theme for docs.nomancry.dev */
+:root {
+  --keystone-paper: #f7f8fa;
+  --keystone-teal: #134e4a;
+  --keystone-teal-deep: #0f3f3c;
+  --keystone-slate: #475569;
+  --keystone-slate-ink: #0f172a;
+  --keystone-ochre: #b45309;
+  --keystone-ochre-strong: #92400e;
+
+  /* Dark-mode defaults (Starlight uses :root for dark mode) */
+  --sl-color-accent-low: #0c2e2c;
+  --sl-color-accent: #2dd4bf;
+  --sl-color-accent-high: #5eead4;
+  --sl-color-white: #f7f8fa;
+  --sl-color-gray-1: #e2e8f0;
+  --sl-color-gray-2: #cbd5e1;
+  --sl-color-gray-3: #94a3b8;
+  --sl-color-gray-4: #64748b;
+  --sl-color-gray-5: #1e2e2e;
+  --sl-color-gray-6: #102020;
+  --sl-color-black: #0b1616;
+  --sl-color-bg: var(--sl-color-black);
+  --sl-color-bg-nav: #0e1c1c;
+  --sl-color-bg-sidebar: #0d1a1a;
+  --sl-color-hairline-light: #1e3333;
+  --sl-color-hairline: #182929;
+  --keystone-highlight: #fbbf24;
+  --keystone-highlight-bg: rgba(245, 158, 11, 0.14);
+  --sl-content-width: 52rem;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #e6f2f1;
+  --sl-color-accent: var(--keystone-teal);
+  --sl-color-accent-high: var(--keystone-teal-deep);
+  --sl-color-white: var(--keystone-slate-ink);
+  --sl-color-gray-1: #1e293b;
+  --sl-color-gray-2: #334155;
+  --sl-color-gray-3: var(--keystone-slate);
+  --sl-color-gray-4: #64748b;
+  --sl-color-gray-5: #d8dee6;
+  --sl-color-gray-6: #edf0f4;
+  --sl-color-gray-7: var(--keystone-paper);
+  --sl-color-black: var(--keystone-paper);
+  --sl-color-bg: var(--keystone-paper);
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #f1f4f7;
+  --sl-color-text: var(--keystone-slate);
+  --sl-color-text-accent: var(--keystone-teal);
+  --sl-color-hairline-light: #e2e8f0;
+  --sl-color-hairline: #cbd5e1;
+  --keystone-highlight: var(--keystone-ochre);
+  --keystone-highlight-bg: rgba(180, 83, 9, 0.08);
+}
+
+.sl-link-button.primary {
+  background-color: var(--keystone-teal);
+  border-color: var(--keystone-teal);
+  color: #ffffff;
+}
+
+.sl-link-button.primary:hover,
+.sl-link-button.primary:focus-visible {
+  background-color: var(--keystone-teal-deep);
+  border-color: var(--keystone-teal-deep);
+}
+
+:where(a, button, summary, input, [tabindex]):focus-visible {
+  outline: 2px solid var(--keystone-highlight);
+  outline-offset: 2px;
+}
+
+[aria-current='page'] {
+  border-inline-start: 3px solid var(--keystone-highlight);
+  font-weight: 600;
+}
+
+table, code, .sl-badge {
+  font-variant-numeric: tabular-nums;
+}
+
+:root[data-theme='light'] .sl-badge.caution {
+  background-color: var(--keystone-highlight-bg);
+  border-color: var(--keystone-highlight);
+  color: var(--keystone-ochre-strong);
+}

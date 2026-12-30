@@ -1,0 +1,34 @@
+# Nomancry (`nc`) Ecosystem Documentation
+
+> Official documentation index for `nomancry-inprod` (https://docs.nomancry.dev). Core: `nc v4.4.0` | Registry: 58 signed records / 47 packages (ML-DSA-65). Format: llms.txt v2.1 | Repositories: 15.
+
+## Documentation Structure
+- [Tutorials](https://docs.nomancry.dev/tutorials/): Guided end-to-end onboarding for nc v4.4.0
+- [How-To Guides](https://docs.nomancry.dev/how-to/): Task-focused operational recipes
+- [Reference](https://docs.nomancry.dev/reference/): CLI commands, APIs, schemas, and contracts
+- [Explanation](https://docs.nomancry.dev/explanation/): Architecture, capability model, and trade-offs
+- [RFCs](https://docs.nomancry.dev/rfcs/): Cross-repo design proposals
+- [Glossary Map](https://docs.nomancry.dev/glossary/): Canonical terminology across all 15 repos
+
+## Core Repositories
+- [nomancry (v4.4.0)](https://github.com/nomancry-inprod/nomancry) — [`docs/llms.txt`](https://github.com/nomancry-inprod/nomancry/blob/main/docs/llms.txt)
+- [.github (main)](https://github.com/nomancry-inprod/.github) — [`llms.txt`](https://github.com/nomancry-inprod/.github/blob/main/llms.txt)
+- [registry (main)](https://github.com/nomancry-inprod/registry) — [`llms.txt`](https://github.com/nomancry-inprod/registry/blob/main/llms.txt)
+
+## Infrastructure Daemons (`ncp-*`, :7432-:7437)
+- [ncp-db (v0.9.0 :7432)](https://github.com/nomancry-inprod/ncp-db) — [`llms.txt`](https://github.com/nomancry-inprod/ncp-db/blob/main/llms.txt)
+- [ncp-broker (v1.0.0 :7433)](https://github.com/nomancry-inprod/ncp-broker) — [`llms.txt`](https://github.com/nomancry-inprod/ncp-broker/blob/main/llms.txt)
+- [ncp-vault (v0.2.0 :7434)](https://github.com/nomancry-inprod/ncp-vault) — [`llms.txt`](https://github.com/nomancry-inprod/ncp-vault/blob/main/llms.txt)
+- [ncp-gateway (v0.2.0 :7435)](https://github.com/nomancry-inprod/ncp-gateway) — [`llms.txt`](https://github.com/nomancry-inprod/ncp-gateway/blob/main/llms.txt)
+- [ncp-metrics (v0.2.0 :7436)](https://github.com/nomancry-inprod/ncp-metrics) — [`llms.txt`](https://github.com/nomancry-inprod/ncp-metrics/blob/main/llms.txt)
+- [ncp-storage (v0.2.0 :7437)](https://github.com/nomancry-inprod/ncp-storage) — [`llms.txt`](https://github.com/nomancry-inprod/ncp-storage/blob/main/llms.txt)
+
+## Distribution
+- [setup-nc (main)](https://github.com/nomancry-inprod/setup-nc) — [`llms.txt`](https://github.com/nomancry-inprod/setup-nc/blob/main/llms.txt)
+- [homebrew-tap (main)](https://github.com/nomancry-inprod/homebrew-tap) — [`llms.txt`](https://github.com/nomancry-inprod/homebrew-tap/blob/main/llms.txt)
+- [scoop-bucket (main)](https://github.com/nomancry-inprod/scoop-bucket) — [`llms.txt`](https://github.com/nomancry-inprod/scoop-bucket/blob/main/llms.txt)
+
+## Tooling & Showcase
+- [ncp-skills (main)](https://github.com/nomancry-inprod/ncp-skills) — [`llms.txt`](https://github.com/nomancry-inprod/ncp-skills/blob/main/llms.txt)
+- [ncp-benchmark (main)](https://github.com/nomancry-inprod/ncp-benchmark) — [`llms.txt`](https://github.com/nomancry-inprod/ncp-benchmark/blob/main/llms.txt)
+- [ncp-demo (main)](https://github.com/nomancry-inprod/ncp-demo) — [`llms.txt`](https://github.com/nomancry-inprod/ncp-demo/blob/main/llms.txt)

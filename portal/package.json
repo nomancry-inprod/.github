@@ -1,0 +1,18 @@
+{
+  "name": "nomancry-docs-portal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Capability Keystone documentation portal for docs.nomancry.dev",
+  "homepage": "https://docs.nomancry.dev",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "llms": "python3 scripts/build-llms.py --strict-count"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.4.13"
+  }
+}
