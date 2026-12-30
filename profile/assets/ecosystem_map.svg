@@ -62,7 +62,7 @@
   <text class="sub" x="61" y="296">MCP Capability Firewall &amp; Tarpit</text>
 
   <rect class="box" x="45" y="324" width="240" height="62" rx="3"/>
-  <text class="title" x="61" y="350">veil</text>
+  <text class="title" x="61" y="350">ncp-vault</text>
   <text class="sub" x="61" y="370">HardwareKey &amp; LeaseToken Broker</text>
 
   <!-- Layer 2: Deception & Dialect (Col 2) -->
