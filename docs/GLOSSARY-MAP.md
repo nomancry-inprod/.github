@@ -9,3 +9,5 @@ Some domain words appear across multiple `nomancry-inprod` repositories with dis
 | **Policy** | Capability/stability rule | Provenance & signature verification rule | SQL/NQL access boundary | Topic/cluster routing rule | VeilQL secret access rule | Fail-closed proxy routing/rate-limit rule | Alert threshold rule | Compaction retention & fencing rule |
 | **Compact** | Not applicable | Forbidden (immutable append-only) | Not exposed in v0.9.0 | Log segment retention | Atomic `POST /compact` / VeilQL `COMPACT` | Forbidden (append-only `ACCESS` WAL) | Forbidden (append-only audit WAL) | Atomic `POST /compact` with `owner.stash` fencing |
 | **Query Language** | `nc` source syntax | TOML manifest schema | SQL + NQL | CQL | VeilQL | AQL | PQL | HTTP object key API |
+
+Non-daemon repositories without a standalone `GLOSSARY.md` (`setup-nc`, `homebrew-tap`, `scoop-bucket`, `ncp-deploy`, `ncp-skills`, `ncp-benchmark`, `ncp-demo`, `ncp-products`, `ncp-packages`, `ncp-examples`, `nc-tasks-app`, `nc-playground`) follow the canonical definitions in `nomancry` (`v4.4.0`) and this map.

@@ -15,20 +15,179 @@
     "signature_algorithm": "ML-DSA-65"
   },
   "repos": [
-    { "name": "nomancry", "group": "core", "version": "v4.4.0", "llms": "docs/llms.txt", "glossary": "GLOSSARY.md", "adrs": "docs/decisions/" },
-    { "name": ".github", "group": "core", "version": "main", "llms": "llms.txt", "glossary": "docs/GLOSSARY-MAP.md", "adrs": null },
-    { "name": "registry", "group": "core", "version": "main", "llms": "llms.txt", "glossary": "GLOSSARY.md", "adrs": "docs/decisions/" },
-    { "name": "setup-nc", "group": "distribution", "version": "main", "llms": "llms.txt", "glossary": null, "adrs": null },
-    { "name": "homebrew-tap", "group": "distribution", "version": "main", "llms": "llms.txt", "glossary": null, "adrs": null },
-    { "name": "scoop-bucket", "group": "distribution", "version": "main", "llms": "llms.txt", "glossary": null, "adrs": null },
-    { "name": "ncp-skills", "group": "tooling", "version": "main", "llms": "llms.txt", "glossary": null, "adrs": null },
-    { "name": "ncp-benchmark", "group": "tooling", "version": "main", "llms": "llms.txt", "glossary": null, "adrs": null },
-    { "name": "ncp-demo", "group": "tooling", "version": "main", "llms": "llms.txt", "glossary": null, "adrs": null },
-    { "name": "ncp-db", "group": "daemon", "version": "v0.9.0", "port": 7432, "llms": "llms.txt", "glossary": "GLOSSARY.md", "adrs": "docs/decisions/" },
-    { "name": "ncp-broker", "group": "daemon", "version": "v1.0.0", "port": 7433, "llms": "llms.txt", "glossary": "GLOSSARY.md", "adrs": "docs/decisions/" },
-    { "name": "ncp-vault", "group": "daemon", "version": "v0.2.0", "port": 7434, "llms": "llms.txt", "glossary": "GLOSSARY.md", "adrs": "docs/decisions/" },
-    { "name": "ncp-gateway", "group": "daemon", "version": "v0.2.0", "port": 7435, "llms": "llms.txt", "glossary": "GLOSSARY.md", "adrs": "docs/decisions/" },
-    { "name": "ncp-metrics", "group": "daemon", "version": "v0.2.0", "port": 7436, "llms": "llms.txt", "glossary": "GLOSSARY.md", "adrs": "docs/decisions/" },
-    { "name": "ncp-storage", "group": "daemon", "version": "v0.2.0", "port": 7437, "llms": "llms.txt", "glossary": "GLOSSARY.md", "adrs": "docs/decisions/" }
+    {
+      "name": "nomancry",
+      "group": "core",
+      "version": "v4.4.0",
+      "llms": "docs/llms.txt",
+      "glossary": "GLOSSARY.md",
+      "adrs": "docs/decisions/"
+    },
+    {
+      "name": ".github",
+      "group": "core",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": "docs/GLOSSARY-MAP.md",
+      "adrs": null
+    },
+    {
+      "name": "registry",
+      "group": "core",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": "GLOSSARY.md",
+      "adrs": "docs/decisions/"
+    },
+    {
+      "name": "setup-nc",
+      "group": "distribution",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    },
+    {
+      "name": "homebrew-tap",
+      "group": "distribution",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    },
+    {
+      "name": "scoop-bucket",
+      "group": "distribution",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    },
+    {
+      "name": "ncp-skills",
+      "group": "tooling",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    },
+    {
+      "name": "ncp-benchmark",
+      "group": "tooling",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    },
+    {
+      "name": "ncp-demo",
+      "group": "tooling",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    },
+    {
+      "name": "ncp-db",
+      "group": "daemon",
+      "version": "v0.9.0",
+      "port": 7432,
+      "llms": "llms.txt",
+      "glossary": "GLOSSARY.md",
+      "adrs": "docs/decisions/"
+    },
+    {
+      "name": "ncp-broker",
+      "group": "daemon",
+      "version": "v1.0.0",
+      "port": 7433,
+      "llms": "llms.txt",
+      "glossary": "GLOSSARY.md",
+      "adrs": "docs/decisions/"
+    },
+    {
+      "name": "ncp-vault",
+      "group": "daemon",
+      "version": "v0.2.0",
+      "port": 7434,
+      "llms": "llms.txt",
+      "glossary": "GLOSSARY.md",
+      "adrs": "docs/decisions/"
+    },
+    {
+      "name": "ncp-gateway",
+      "group": "daemon",
+      "version": "v0.2.0",
+      "port": 7435,
+      "llms": "llms.txt",
+      "glossary": "GLOSSARY.md",
+      "adrs": "docs/decisions/"
+    },
+    {
+      "name": "ncp-metrics",
+      "group": "daemon",
+      "version": "v0.2.0",
+      "port": 7436,
+      "llms": "llms.txt",
+      "glossary": "GLOSSARY.md",
+      "adrs": "docs/decisions/"
+    },
+    {
+      "name": "ncp-storage",
+      "group": "daemon",
+      "version": "v0.2.0",
+      "port": 7437,
+      "llms": "llms.txt",
+      "glossary": "GLOSSARY.md",
+      "adrs": "docs/decisions/"
+    },
+    {
+      "name": "ncp-deploy",
+      "group": "distribution",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    },
+    {
+      "name": "ncp-products",
+      "group": "tooling",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    },
+    {
+      "name": "ncp-packages",
+      "group": "tooling",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    },
+    {
+      "name": "ncp-examples",
+      "group": "tooling",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    },
+    {
+      "name": "nc-tasks-app",
+      "group": "tooling",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    },
+    {
+      "name": "nc-playground",
+      "group": "tooling",
+      "version": "main",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
+    }
   ]
 }
