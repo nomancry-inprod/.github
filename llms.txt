@@ -1,9 +1,9 @@
 # Nomancry (`nc`) Ecosystem — Organization Docs Index
 
-> Zero-dependency systems programming language (`nc` v4.4.0) compiling to strict ISO C99, plus a 6-daemon pure-`.nc` infrastructure stack (`ncp-*`) and an ML-DSA-65 signed package registry.
+> Zero-dependency systems programming language (`nc` v0.0.41) compiling to strict ISO C99, plus a 6-daemon pure-`.nc` infrastructure stack (`ncp-*`) and an ML-DSA-65 signed package registry.
 
 ## Core & Distribution
-- [nomancry](https://github.com/nomancry-inprod/nomancry): Compiler, runtime, stdlib (`v4.4.0`), `SPEC.md`, `STABILITY.md`, `GLOSSARY.md`
+- [nomancry](https://github.com/nomancry-inprod/nomancry): Compiler, runtime, stdlib (`v0.0.41`), `SPEC.md`, `STABILITY.md`, `GLOSSARY.md`
 - [registry](https://github.com/nomancry-inprod/registry): Immutable ML-DSA-65 signed package index (58 signed records / 47 packages)
 - [setup-nc](https://github.com/nomancry-inprod/setup-nc): Installer scripts and GitHub Action for pinning `nc`
 - [homebrew-tap](https://github.com/nomancry-inprod/homebrew-tap): Homebrew formula for macOS/Linux

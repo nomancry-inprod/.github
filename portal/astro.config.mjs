@@ -17,8 +17,8 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Nomancry (NC) Docs',
-      description: 'Official documentation for nc v4.4.0, six ncp-* daemons, and the ML-DSA-65 signed registry.',
-      tagline: 'Capability Keystone · nc v4.4.0 · 58 signed records / 47 packages',
+      description: 'Official documentation for nc v0.0.41, six ncp-* daemons, and the ML-DSA-65 signed registry.',
+      tagline: 'Capability Keystone · nc v0.0.41 · 58 signed records / 47 packages',
       pagefind: true,
       lastUpdated: true,
       customCss: ['./src/styles/keystone.css'],
