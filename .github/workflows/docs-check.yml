@@ -1,0 +1,53 @@
+name: docs-check
+
+on:
+  workflow_call:
+    inputs:
+      paths:
+        description: "Space-separated doc files or directories to lint"
+        required: false
+        type: string
+        default: "README.md docs/ GLOSSARY.md llms.txt"
+      drift_map:
+        description: "Path to repo-local drift-map.tsv (skipped if absent)"
+        required: false
+        type: string
+        default: "docs/drift-map.tsv"
+      strict_drift:
+        description: "Fail the workflow if stale docs are detected"
+        required: false
+        type: boolean
+        default: false
+
+jobs:
+  docs-hygiene:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout target repository (full history for drift check)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Checkout shared org scripts
+        uses: actions/checkout@v4
+        with:
+          repository: nomancry-inprod/.github
+          path: .org-scripts
+          sparse-checkout: scripts
+
+      - name: Lint documentation (brand, ports, relative links)
+        run: |
+          existing=()
+          for p in ${{ inputs.paths }}; do
+            [ -e "$p" ] && existing+=("$p")
+          done
+          python3 .org-scripts/scripts/lint-docs.py "${existing[@]}"
+
+      - name: Check Git-based documentation drift
+        if: hashFiles(inputs.drift_map) != ''
+        run: |
+          flag=""
+          if [ "${{ inputs.strict_drift }}" = "true" ]; then
+            flag="--strict"
+          fi
+          bash .org-scripts/scripts/check-doc-drift.sh "${{ inputs.drift_map }}" "$flag"
