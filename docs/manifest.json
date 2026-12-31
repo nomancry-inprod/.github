@@ -1,6 +1,6 @@
 {
   "ecosystem": "nomancry-inprod",
-  "core_version": "v0.0.41",
+  "core_version": "v0.0.44",
   "versioning": "MAJOR.FEATURE.HOTFIX",
   "palette": {
     "paper": "#F7F8FA",
@@ -18,7 +18,7 @@
     {
       "name": "nomancry",
       "group": "core",
-      "version": "v0.0.41",
+      "version": "v0.0.44",
       "llms": "docs/llms.txt",
       "glossary": "GLOSSARY.md",
       "adrs": "docs/decisions/"
