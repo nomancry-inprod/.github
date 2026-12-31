@@ -28,6 +28,7 @@
 - [ncp-examples](https://github.com/nomancry-inprod/ncp-examples): Reference applications, starter kits, and showcase examples
 - [nc-tasks-app](https://github.com/nomancry-inprod/nc-tasks-app): NC + React + TypeScript + WASM starter template
 - [nc-playground](https://github.com/nomancry-inprod/nc-playground): Browser playground and WASM smoke tests
+- [nc-os](https://github.com/nomancry-inprod/nc-os): `v0.26.0` — Bare-metal x86_64 AI OS kernel in Strict ISO C99 + GAS Assembly (Ring-3 ELF64, 18 GCC coreutils, VirtIO-Blk/Net, NCFS, Q16.16 AI/Transformer)
 
 ## Documentation Standards
 - [Org Templates](https://github.com/nomancry-inprod/.github/tree/main/docs/templates): Standard `README.md`, `GLOSSARY.md`, `STABILITY.md`, `ADR-TEMPLATE.md`, `RFC-TEMPLATE.md`, `AGENTS.md`, `llms.txt`

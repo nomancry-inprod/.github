@@ -188,6 +188,14 @@
       "llms": "llms.txt",
       "glossary": null,
       "adrs": null
+    },
+    {
+      "name": "nc-os",
+      "group": "tooling",
+      "version": "v0.26.0",
+      "llms": "llms.txt",
+      "glossary": null,
+      "adrs": null
     }
   ]
 }

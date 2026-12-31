@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 import sys
 
-EXPECTED_REPO_COUNT = 21
+EXPECTED_REPO_COUNT = 22
 PORTAL_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MANIFEST = PORTAL_ROOT.parent / "docs" / "manifest.json"
 DEFAULT_OUTPUT = PORTAL_ROOT / "public" / "llms.txt"
@@ -19,18 +19,18 @@ CANONICAL_SITE = "https://docs.nomancry.dev"
 DEFAULT_ORG = "nomancry-inprod"
 
 DIATAXIS_LINKS = [
-    ("Tutorials", f"{CANONICAL_SITE}/tutorials/", "Guided end-to-end onboarding for nc v0.0.41"),
+    ("Tutorials", f"{CANONICAL_SITE}/tutorials/", "Guided end-to-end onboarding for nc v0.0.44"),
     ("How-To Guides", f"{CANONICAL_SITE}/how-to/", "Task-focused operational recipes"),
     ("Reference", f"{CANONICAL_SITE}/reference/", "CLI commands, APIs, schemas, and contracts"),
     ("Explanation", f"{CANONICAL_SITE}/explanation/", "Architecture, capability model, and trade-offs"),
     ("RFCs", f"{CANONICAL_SITE}/rfcs/", "Cross-repo design proposals"),
-    ("Glossary Map", f"{CANONICAL_SITE}/glossary/", "Canonical terminology across all 21 repos"),
+    ("Glossary Map", f"{CANONICAL_SITE}/glossary/", "Canonical terminology across all 22 repos"),
 ]
 
 
 def render_llms_txt(manifest: dict) -> tuple[str, int]:
     repos = manifest.get("repos", [])
-    core_version = manifest.get("core_version", "v0.0.41")
+    core_version = manifest.get("core_version", "v0.0.44")
     reg = manifest.get("registry", {})
     signed = reg.get("signed_records", 58)
     pkgs = reg.get("packages", 47)

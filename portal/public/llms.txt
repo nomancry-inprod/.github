@@ -1,6 +1,6 @@
 # Nomancry (`nc`) Ecosystem Documentation
 
-> Official documentation index for `nomancry-inprod` (https://docs.nomancry.dev). Core: `nc v0.0.44` | Registry: 58 signed records / 47 packages (ML-DSA-65). Format: llms.txt v2.1 | Repositories: 21.
+> Official documentation index for `nomancry-inprod` (https://docs.nomancry.dev). Core: `nc v0.0.44` | Registry: 58 signed records / 47 packages (ML-DSA-65). Format: llms.txt v2.1 | Repositories: 22.
 
 ## Documentation Structure
 - [Tutorials](https://docs.nomancry.dev/tutorials/): Guided end-to-end onboarding for nc v0.0.44
@@ -8,7 +8,7 @@
 - [Reference](https://docs.nomancry.dev/reference/): CLI commands, APIs, schemas, and contracts
 - [Explanation](https://docs.nomancry.dev/explanation/): Architecture, capability model, and trade-offs
 - [RFCs](https://docs.nomancry.dev/rfcs/): Cross-repo design proposals
-- [Glossary Map](https://docs.nomancry.dev/glossary/): Canonical terminology across all 21 repos
+- [Glossary Map](https://docs.nomancry.dev/glossary/): Canonical terminology across all 22 repos
 
 ## Core Repositories
 - [nomancry (v0.0.44)](https://github.com/nomancry-inprod/nomancry) — [`docs/llms.txt`](https://github.com/nomancry-inprod/nomancry/blob/main/docs/llms.txt)
@@ -38,3 +38,4 @@
 - [ncp-examples (main)](https://github.com/nomancry-inprod/ncp-examples) — [`llms.txt`](https://github.com/nomancry-inprod/ncp-examples/blob/main/llms.txt)
 - [nc-tasks-app (main)](https://github.com/nomancry-inprod/nc-tasks-app) — [`llms.txt`](https://github.com/nomancry-inprod/nc-tasks-app/blob/main/llms.txt)
 - [nc-playground (main)](https://github.com/nomancry-inprod/nc-playground) — [`llms.txt`](https://github.com/nomancry-inprod/nc-playground/blob/main/llms.txt)
+- [nc-os (v0.26.0)](https://github.com/nomancry-inprod/nc-os) — [`llms.txt`](https://github.com/nomancry-inprod/nc-os/blob/main/llms.txt)

@@ -76,7 +76,7 @@ def main() -> int:
         out.write_text(
             with_frontmatter(
                 "RFC-001: Documentation & Doctest Standard",
-                "Canonical documentation, Diátaxis, Capability Keystone, and doctest standard across all 21 repos.",
+                "Canonical documentation, Diátaxis, Capability Keystone, and doctest standard across all 22 repos.",
                 rfc1.read_text(encoding="utf-8"),
             ),
             encoding="utf-8",

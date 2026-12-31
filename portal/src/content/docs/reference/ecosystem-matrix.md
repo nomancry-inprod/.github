@@ -1,11 +1,11 @@
 ---
 title: Ecosystem Matrix
-description: Verified inventory of all 21 nomancry-inprod repositories, ncp-* daemon ports, versioning rules, registry invariants, and Capability Keystone design tokens.
+description: Verified inventory of all 22 nomancry-inprod repositories, ncp-* daemon ports, versioning rules, registry invariants, and Capability Keystone design tokens.
 sidebar:
   order: 1
 ---
 
-This reference catalogs the 21 canonical repositories tracked by [`docs/manifest.json`](https://github.com/nomancry-inprod/.github/blob/main/docs/manifest.json) for the **NC Ecosystem** (`nomancry-inprod`). Every entry reflects live repository metadata, `llms.txt` coverage, glossary placement, and ADR tracking.
+This reference catalogs the 22 canonical repositories tracked by [`docs/manifest.json`](https://github.com/nomancry-inprod/.github/blob/main/docs/manifest.json) for the **NC Ecosystem** (`nomancry-inprod`). Every entry reflects live repository metadata, `llms.txt` coverage, glossary placement, and ADR tracking.
 
 ## Core Repositories (3)
 
@@ -24,7 +24,7 @@ This reference catalogs the 21 canonical repositories tracked by [`docs/manifest
 | `nomancry-inprod/scoop-bucket` | `main` | `llms.txt` | Scoop manifest bucket for Windows installations |
 | `nomancry-inprod/ncp-deploy` | `main` | `llms.txt` | Container, systemd, and Kubernetes staging manifests |
 
-## Tooling, Packages & Showcase Repositories (8)
+## Tooling, Packages & Showcase Repositories (9)
 
 | Repository | Version | `llms.txt` Path | Role |
 | :--- | :--- | :--- | :--- |
@@ -36,6 +36,7 @@ This reference catalogs the 21 canonical repositories tracked by [`docs/manifest
 | `nomancry-inprod/ncp-examples` | `main` | `llms.txt` | Reference applications, starter kits, and showcase examples |
 | `nomancry-inprod/nc-tasks-app` | `main` | `llms.txt` | `nc` + React + TypeScript + WASM starter template |
 | `nomancry-inprod/nc-playground` | `main` | `llms.txt` | Browser playground and WASM smoke tests |
+| `nomancry-inprod/nc-os` | `v0.26.0` | `llms.txt` | Bare-metal x86_64 AI OS kernel in Strict ISO C99 + GAS Assembly (Ring-3 ELF64, 18 coreutils, VirtIO-Blk/Net, NCFS, Q16.16 AI) |
 
 ## Pure-`.nc` Daemons (6)
 
